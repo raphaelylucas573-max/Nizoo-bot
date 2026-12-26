@@ -108,8 +108,8 @@ module.exports = {
  
   author : process.env.PACK_AUTHER|| "",
   packname: process.env.PACK_NAME || "",
-  botname : process.env.BOT_NAME  || "Suhail-Md",
-  ownername:process.env.OWNER_NAME|| "Suhail:Shy<3",
+  botname : process.env.BOT_NAME  || "Nizoo_Bot-Md",
+  ownername:process.env.OWNER_NAME|| "Nizoo_bot:Shy<3",
   // These were read as Config.MsgsInLog / Config.warncount by plugins but never exported,
   // so they were always undefined (message log could never turn on, WARN_COUNT parsed to NaN).
   MsgsInLog: global.MsgsInLog || "false",
