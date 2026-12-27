@@ -1,11 +1,26 @@
-FROM quay.io/globaltechinc/suhail-v3
+FROM node:24-bookworm
 
-RUN git clone https://github.com/GlobalTechInfo/Suhail-Md-3.0 /root/smdd
+WORKDIR /app
 
-WORKDIR /root/smdd
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ffmpeg \
+    python3 \
+    make \
+    g++ \
+    pkg-config \
+    libcairo2-dev \
+    libpango1.0-dev \
+    libjpeg-dev \
+    libgif-dev \
+    librsvg2-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY package*.json ./
 
 RUN npm ci
 
+COPY . .
+
 EXPOSE 8000
 
-CMD ["npm","start"]
+CMD ["npm", "start"]
