@@ -1,25 +1,26 @@
+
 {
-  "name": "suhail-md",
+  "name": "nizoo-bot",
   "version": "3.2.0-dev",
-  "status": "testing suhail-md-3",
-  "description": "Multi device whatsapp bot.",
+  "status": "testing nizoo-bot",
+  "description": "NIZOO BOT - Multi device WhatsApp bot.",
   "main": "index.js",
   "type": "commonjs",
   "engines": {
     "node": ">=24.0.0"
   },
   "scripts": {
-    "run": "pm2 start . --deep-monitoring --attach --name Suhail",
-    "suhail": "pm2 start . --deep-monitoring --attach --name Suhail",
-    "start": "pm2 start . --attach --name Suhail",
-    "stop": "pm2 stop Suhail",
+    "run": "pm2 start . --deep-monitoring --attach --name NIZOO-BOT",
+    "nizoo": "pm2 start . --deep-monitoring --attach --name NIZOO-BOT",
+    "start": "pm2 start . --attach --name NIZOO-BOT",
+    "stop": "pm2 stop NIZOO-BOT",
     "check": "node .github/scripts/syntax-check.js && node .github/scripts/check-deps.js && node .github/scripts/contract-check.js && node .github/scripts/smoke.js",
     "audit:ci": "npm audit --audit-level=high",
     "verify": "npm run check && npm run audit:ci",
     "--postinstall": "npx puppeteer@latest install --y",
     "bench": "node scripts/bench.mjs"
   },
-  "author": "GlobalTechInfo",
+  "author": "NIZOO BOT",
   "license": "MIT",
   "dependencies": {
     "@hapi/boom": "^9.1.4",
@@ -64,12 +65,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GlobalTechInfo/Suhail-Md-3.0.git"
+    "url": "git+https://github.com/raphaelylucas573-max/Nizoo-bot.git"
   },
   "bugs": {
-    "url": "https://github.com/GlobalTechInfo/Suhail-Md-3.0/issues"
+    "url": "https://github.com/raphaelylucas573-max/Nizoo-bot/issues"
   },
-  "homepage": "https://github.com/GlobalTechInfo/Suhail-Md-3.0#readme",
+  "homepage": "https://github.com/raphaelylucas573-max/Nizoo-bot#readme",
   "overrides": {
     "jsonpath-plus": "^10.3.0",
     "xml2js": "^0.6.2",
