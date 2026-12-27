@@ -1,211 +1,61 @@
-# SUHAIL-MD (V3)
-<p align="center">
-<a href="https://github.com/GlobalTechInfo"><img title="Author" src="https://i.ibb.co/W5grzHJ/pk.jpg?style=for-the-badge&logo=github"></a>
 
+# NIZOO BOT
 
-  <p align="center">
-<a href="https://github.com/GloablTechInfo/followers"><img title="Followers" src="https://img.shields.io/github/followers/GlobalTechInfo?color=blue&style=flat-square"></a>
-<a href="https://github.com/GlobalTechInfo/Suhail-Md-3.0/stargazers/"><img title="Stars" src="https://img.shields.io/github/stars/GlobalTechInfo/Suhail-Md-3.0?color=blue&style=flat-square"></a>
-<a href="https://github.com/GlobalTechInfo/Suhail-Md-3.0/network/members"><img title="Forks" src="https://img.shields.io/github/forks/GlobalTechInfo/Suhail-Md-3.0?color=blue&style=flat-square"></a>
-<a href="https://github.com/GlobalTechInfo/Suhail-Md-3.0/"><img title="Size" src="https://img.shields.io/github/repo-size/GlobalTechInfo/Suhail-Md-3.0?style=flat-square&color=green"></a>
-<a href="https://github.com/GlobalTechInfo/Suhail-Md-3.0/graphs/commit-activity"><img height="20" src="https://img.shields.io/badge/Maintained%3F-yes-green.svg"></a>&nbsp;&nbsp;
-</p>
-<p align='center'>
-</p>
-   
-<p align="center">
+**NIZOO BOT – Multi-Device WhatsApp Bot**
 
-  <a aria-label="Join our chats" href="https://t.me/suhailBotInc" target="_blank">
-    <img alt="telegram" src="https://img.shields.io/badge/Join Group-25D366?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
- 
+Welcome to NIZOO BOT, a multi-device WhatsApp bot built with Node.js to make your messaging experience better.
+
+**Original Author:** GlobalTechInfo  
+**Maintained By:** NIZOO BOT
 
 ---
 
-
- <p align="center"><img src="https://profile-counter.glitch.me/{SUHAILMD-3}/count.svg" alt="GlobalTechInfo :: Visitor's Count" old_src="https://profile-counter.glitch.me/{GlobalTechInfo}/count.svg" /></p>
-
-
-  <p align="center"> Meet Suhail-X, Your All-in-One WhatsApp Excitement Buddy! Enjoy a thrilling messaging experience like never before. Suhail_x whatsapp bot brings a world of excitement and joy to your chats. Express yourself with unique flair and add a touch of excitement to every conversation. ✨🤖 </p
-  
-  <a href="https://github.com/GlobalTechInfo/Suhail-Md-3.0/fork"><img title="SUHAIL-MD" src="https://img.shields.io/badge/FORK-SUHAIL MD-h?color=blue&style=for-the-badge&logo=stackshare"></a>
-
-
- 
-
- 
 ## Deployment Methods
----
 
-1. ***Get [`SESSION ID`](https://suhail-pair.onrender.com/)  by Pair Code Or scanning QR code. `Whatapp>Three dots>Linked Devices`***
+1. Get your WhatsApp SESSION ID using the Pairing Code or QR Code website.
+2. Get a MongoDB URI if required.
+3. Deploy your NIZOO BOT using a supported hosting platform.
 
-2.  ***Get a Mongodb uri from [`Mongodb`] | [`Tutorial`](https://youtu.be/4YEUtGlqkl4).***
-3.  ***`Star ⭐` repository & Click [`FORK`](https://github.com/SuhailTechInfo/Suhail-Md-3/fork)***
-   
-4.  #### DEPLOY IN HEROKU 
+### Deployment Platforms
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=new)
-
---------
-5.  #### DEPLOY IN REPLIT
-
-   <a href='https://repl.it/github/GlobalTechInfo/Suhail-Md-3.0' target="_blank"><img alt='DEPLOY' src='https://img.shields.io/badge/-REPLIT-orange?style=for-the-badge&logo=replit&logoColor=white'/></a>
-
---------
-6.  #### DEPLOY IN KOYEB
-
-<a href='https://app.koyeb.com/auth/signin' target="_blank"><img alt='DEPLOY' src='https://img.shields.io/badge/-KOYEB-blue?style=for-the-badge&logo=koyeb&logoColor=white'/></a>
-
---------
-7.  #### DEPLOY IN GLITCH
-
-<a href='https://glitch.com/signup' target="_blank"><img alt='DEPLOY' src='https://img.shields.io/badge/GLITCH-h?color=pink&style=for-the-badge&logo=glitch'/></a></p>
-
---------
-
-8.  #### DEPLOY IN CODESPACE
-
-<a href='https://github.com/codespaces/new' target="_blank"><img alt='DEPLOY' src='https://img.shields.io/badge/CODESPACE-h?color=navy&style=for-the-badge&logo=visualstudiocode'/></a></p>
-
---------
-
-9. #### DEPLOY IN RENDER
-
-<a href='https://dashboard.render.com' target="_blank"><img alt='DEPLOY' src='https://img.shields.io/badge/RENDER-h?color=maroon&style=for-the-badge&logo=render'/></a></p>
-
---------
-10. #### DEPLOY IN RAILWAY
-
-<a href='https://railway.app/new' target="_blank"><img alt='DEPLOY' src='https://img.shields.io/badge/RAILWAY-h?color=black&style=for-the-badge&logo=railway'/></a></p>
-
---------
-
+- [Heroku](https://www.heroku.com/)
+- [Replit](https://replit.com/)
+- [Koyeb](https://www.koyeb.com/)
+- [Render](https://render.com/)
+- [Railway](https://railway.app/)
+- [GitHub Codespaces](https://github.com/codespaces)
 
 ---
 
-11. ## Deploy In VPS or PC
-- You need to Install git,ffmpeg,curl,nodejs with pm2 
-   1. Install git ffmpeg curl 
-      ``` 
-       sudo apt -y update &&  sudo apt -y upgrade 
-       sudo apt -y install git ffmpeg curl imagemagick
-      ``` 
-   2. Install nodejs  
-      ```   
-      sudo apt -y remove nodejs
-      curl -fsSl https://deb.nodesource.com/setup_24.x | sudo bash - && sudo apt -y install nodejs
-      ```
-  
-   3. Install pm2
-      ```
-      sudo npm install -g pm2
-      ```
-  
-   4. Clone Repo and install required packages
-      ```
-      git clone https://github.com/GlobalTechInfo/Suhail-Md-3.0
-      cd Suhail-Md-3.0
-      npm install
-      ```
+## Requirements
 
-   5. Create an env file for ENV. 
-      ```
-      touch config.env
-      nano config.env
-      ```
-      copy paste lines below.
+- Node.js 24 or later
+- Git
+- FFmpeg
+- npm
 
-      ```
-      OWNER_NUMBER="923184474176"
-      SESSION_ID = "SESSION_85_23_59_01_kjgfgfclhj"
-      THUMB_IMAGE = "https://telegra.ph/file/d5b1c3544fedc23e11a06.jpg"
-      OWNER_NAME = "Suhail"
-      PREFIX = .
-      WARN_COUNT = 3
-      DISABLE_PM = "false"
-      THEME= "SUHAIL"
-      MODE = "public"
-      ANTILINK_VALUES = "https://,chat.whatsapp.com"
-      
-      ```
-      ctrl + s and ctrl + x, To save and exit
+## Installation
 
-   7. start and stop bot
- 
-      To start bot ``` npm start ```,
-      To stop bot ``` npm stop ```
-
-### TUTORIAL FOR TERMUX/UBUNTU
-<a href="https://youtu.be/oXQjl39Bl7M"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=ff000000&link=https://youtu.be/oXQjl39Bl7M" /><br>
-
---------
-
-12.   ## TERMUX/UBUNTU
-_First Of All Fork The Repo Then You'll Be Able To Do All The Remaining Steps.Add environment variables in config.env and config.js then run
-following commands_
-```
-apt update && apt -y upgrade
-```
-```
-apt install proot-distro
-```
-```
-proot-distro install ubuntu
-```
-```
-proot-distro login ubuntu
-```
-```
-apt-get update && apt-get -y full-upgrade
-```
-```
-apt install -y sudo
-```
-```
-sudo apt -y install git ffmpeg curl imagemagick webp
-```
-```
-sudo apt -y remove nodejs
-curl -fsSl https://deb.nodesource.com/setup_24.x | sudo bash - && sudo apt -y install nodejs
-```
-```
-sudo npm install -g pm2
-```
-_Before Cloning It,Make Sure Get Session ID Via Pairing Or Scanning.Add Session ID And Owner Number In config.env And config.js.This Process Can Be Done In Fork Only.After That Clone The Fork And Execute Remaining Commands._
-
-```
-git clone https://github.com/GlobalTechInfo/Suhail-Md-3.0
-```
-```
-cd Suhail-Md-3.0
-```
-```
-npm ci
-```
-```
+```bash
+git clone https://github.com/raphaelylucas573-max/Nizoo-bot
+cd Nizoo-bot
+npm install
 npm start
 ```
-  
- ---
- 
-<h2 align="center">  NOTICE </h2>
----
-- *Suhail-Md is not made by `WhatsApp Inc.` Sometimes or misusing the bot might `ban` your `WhatsApp account!`*
-- *In that case, I'm not responsible for banning your account.*
-- *Use Suhail-Md at your own risk by keeping this warning in mind.*
- 
 
-- Star ⭐ repo if you like this bot.
---------
-
-## ✅ Checks before push
-
-Run the same checks CI runs:
+## Verification
 
 ```bash
 npm ci
 npm run verify
 ```
 
+---
 
+## NOTICE
 
+NIZOO BOT is an independent WhatsApp automation project and is not affiliated with WhatsApp Inc.
+
+Use the bot responsibly. Misuse may result in restrictions on your WhatsApp account.
+
+**Original project credit: GlobalTechInfo.**
